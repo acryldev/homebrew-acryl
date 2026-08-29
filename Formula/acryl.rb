@@ -11,7 +11,9 @@ class Acryl < Formula
     # Install the bundled CLI plus its runtime dependencies under libexec.
     libexec.install "bin.js", "package.json"
     cd libexec do
-      system "npm", "install", "--production", "--no-audit", "--no-fund"
+      # --legacy-peer-deps: dshmarket@1.17.1 declares an optional peer on an
+      # older dsh-settings range that npm 11 otherwise rejects as a hard error.
+      system "npm", "install", "--production", "--no-audit", "--no-fund", "--legacy-peer-deps"
     end
 
     # A Homebrew bin entry is a symlink, which defeats the CLI's
