@@ -10,13 +10,14 @@ Agents may come and go. The work continues.
 ## Install
 
 ```sh
-brew tap acryldev/acryl
 brew install acryl
 ```
 
+The `acryl` formula is in Homebrew's main list: <https://formulae.brew.sh/formula/acryl>. `brew upgrade acryl` updates it.
+
 ## About
 
-ACRYL is in early (alpha) development. This tap currently provides the `acryl` terminal command. The Electron desktop application will be published as a cask (`brew install --cask acryl`) once it is packaged.
+ACRYL is in early (alpha) development. This tap is an earlier copy; the `acryl` command installs from Homebrew's main list above.
 
 - Website: https://acryl.dev
 - Source: https://github.com/acryldev/acryl
